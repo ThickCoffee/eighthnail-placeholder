@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,6 +8,8 @@ version = "0.0.1"
 description = "Deterministic guardrails and containment harness for autonomous AI agents."
 readme = "README.md"
 requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "EighthNail", email = "ops@eighthnail.com" }
 ]
@@ -21,4 +23,4 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://eighthnail.com"
-Repository = "https://github.com"
+Repository = "https://github.com/ThickCoffee/eighthnail-placeholder"
